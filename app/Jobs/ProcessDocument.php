@@ -23,7 +23,7 @@ class ProcessDocument implements ShouldQueue
 
         sleep(5);
 
-        $contents = Storage::disk('public')->get($this->document->file_path);
+        $contents = Storage::disk('local')->get($this->document->file_path);
         $wordCount = str_word_count(strip_tags($contents));
 
         $this->document->update([

@@ -33,6 +33,6 @@ class DocumentController extends Controller
         return (new DocumentResource($document))
             ->additional(['message' => 'Document uploaded, processing in background.'])
             ->response()
-            ->setStatusCode(201);
+            ->setStatusCode(202);
     }
 }
